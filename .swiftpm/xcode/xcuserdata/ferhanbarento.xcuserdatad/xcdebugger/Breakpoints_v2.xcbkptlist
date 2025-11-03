@@ -8,7 +8,7 @@
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
             uuid = "CED9038B-F311-426C-A58B-D70989AC9029"
-            shouldBeEnabled = "Yes"
+            shouldBeEnabled = "No"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
             filePath = "Sources/BuggyCore/Stats.swift"
@@ -24,7 +24,7 @@
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
             uuid = "77B76163-C48F-40F7-873E-AC067C625DAC"
-            shouldBeEnabled = "Yes"
+            shouldBeEnabled = "No"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
             filePath = "Sources/BuggyCore/Stats.swift"
@@ -40,7 +40,7 @@
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
             uuid = "3E9E6209-5B1C-4195-8FE2-6B9F91691621"
-            shouldBeEnabled = "Yes"
+            shouldBeEnabled = "No"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
             filePath = "Sources/BuggyCore/Stats.swift"
@@ -50,36 +50,22 @@
             endingLineNumber = "27"
             landmarkName = "SafeBox"
             landmarkType = "3">
-            <Locations>
-               <Location
-                  uuid = "3E9E6209-5B1C-4195-8FE2-6B9F91691621 - 940016d8de3a3f58"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "BuggyCore.SafeBox.get() -&gt; &#x3c4;_0_0"
-                  moduleName = "BuggySwiftUITests"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ferhanbarento/Downloads/iOSDebuggingPractice/Sources/BuggyCore/Stats.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "27"
-                  endingLineNumber = "27">
-               </Location>
-               <Location
-                  uuid = "3E9E6209-5B1C-4195-8FE2-6B9F91691621 - 1c2a068c9d56bfa3"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #1 () -&gt; &#x3c4;_0_0 in BuggyCore.SafeBox.get() -&gt; &#x3c4;_0_0"
-                  moduleName = "BuggySwiftUITests"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ferhanbarento/Downloads/iOSDebuggingPractice/Sources/BuggyCore/Stats.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "27"
-                  endingLineNumber = "27">
-               </Location>
-            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "631020D5-6B96-4203-9231-82ACD35612B0"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Sources/BuggyNetworking/APIClient.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "69"
+            endingLineNumber = "69"
+            landmarkName = "unknown"
+            landmarkType = "0">
          </BreakpointContent>
       </BreakpointProxy>
    </Breakpoints>

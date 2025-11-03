@@ -2,7 +2,7 @@ import SwiftUI
 import Combine
 
 public final class CounterModel: ObservableObject {
-    var count: Int = 0 // BUG: should be @Published
+    @Published public var count: Int = 0 // BUG: should be @Published
     private var timer: AnyCancellable?
 
     public init() {}

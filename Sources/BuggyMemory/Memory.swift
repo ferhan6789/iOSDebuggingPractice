@@ -23,8 +23,8 @@ public final class Consumer {
     let downloader = Downloader()
     public var lastData: Data?
     public init() {
-        downloader.onData = { data in
-            self.lastData = data // BUG: retain cycle potential
+        downloader.onData = { [weak self] data in
+            self?.lastData = data
         }
     }
     public func start() { downloader.download { data in ImageCache.shared.set(data, for: "k") } }
